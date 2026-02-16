@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Motors | Luxury Car Dealership</title>
+    <meta name="description" content="Discover the finest selection of luxury vehicles at Elite Motors. Premium service, world-class cars.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@300;400;600;700&family=Noto+Sans+Arabic:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">ELITE<span class="highlight">MOTORS</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" data-i18n="nav-home">Home</a></li>
+                <li><a href="#cars" data-i18n="nav-cars">Showroom</a></li>
+                <li><a href="#about" data-i18n="nav-about">About</a></li>
+                <li><a href="#contact" data-i18n="nav-contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="lang-toggle" class="icon-btn" title="Switch Language">
+                    <i class="fas fa-globe"></i>
+                    <span class="lang-text">AR</span>
+                </button>
+                <button id="theme-toggle" class="icon-btn" title="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="cart-wrapper">
+                    <button id="cart-btn" class="icon-btn" title="View Cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span id="cart-count">0</span>
+                    </button>
+                </div>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 data-i18n="hero-title">Experience Pure Performance</h1>
+            <p data-i18n="hero-subtitle">The ultimate destination for luxury and exotic vehicles. Drive your dream today.</p>
+            <div class="hero-btns">
+                <a href="#cars" class="btn primary-btn" data-i18n="hero-cta-primary">View Inventory</a>
+                <a href="#contact" class="btn secondary-btn" data-i18n="hero-cta-secondary">Contact Us</a>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </header>
+
+    <!-- Showroom Section -->
+    <section id="cars" class="showroom section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="showroom-title">Our Premier Collection</h2>
+                <p data-i18n="showroom-subtitle">Handpicked luxury vehicles for the discerning driver.</p>
+            </div>
+            <div id="cars-grid" class="cars-grid">
+                <!-- Cars will be injected here via JS -->
+                 <div class="empty-state">
+                    <i class="fas fa-car-side"></i>
+                    <p data-i18n="empty-cars">Updates coming soon. Stay tuned for our new selection!</p>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features section-padding">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-shield-halved"></i>
+                    <h3 data-i18n="feature-1-title">Certified Quality</h3>
+                    <p data-i18n="feature-1-desc">All vehicles undergo rigorous 150-point inspection.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3 data-i18n="feature-2-title">Trusted Deals</h3>
+                    <p data-i18n="feature-2-desc">Transparent pricing and flexible financing options.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-headset"></i>
+                    <h3 data-i18n="feature-3-title">24/7 Support</h3>
+                    <p data-i18n="feature-3-desc">Dedicated concierge for all your automotive needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <div class="footer-logo">ELITE<span>MOTORS</span></div>
+                    <p data-i18n="footer-desc">Redefining the luxury automotive experience. Join the elite.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <h3 data-i18n="footer-contact-title">Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Luxury Ave, Dubai, UAE</li>
+                        <li><i class="fas fa-phone"></i> +971 4 000 0000</li>
+                        <li><i class="fas fa-envelope"></i> info@elitemotors.com</li>
+                    </ul>
+                </div>
+                <div class="footer-hours">
+                    <h3 data-i18n="footer-hours-title">Opening Hours</h3>
+                    <p><span data-i18n="footer-mon-fri">Mon - Fri</span>: 09:00 - 20:00</p>
+                    <p><span data-i18n="footer-sat">Sat</span>: 10:00 - 18:00</p>
+                    <p><span data-i18n="footer-sun">Sun</span>: <span data-i18n="footer-closed">Closed</span></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Elite Motors. <span data-i18n="footer-rights">All Rights Reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2 data-i18n="cart-title">Your Cart</h2>
+            <button id="close-cart" class="close-btn">&times;</button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <!-- Items injected by JS -->
+            <p class="empty-cart-msg" data-i18n="cart-empty">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span data-i18n="cart-total">Total:</span>
+                <span id="total-amount">$0.00</span>
+            </div>
+            <button class="btn primary-btn checkout-btn" data-i18n="cart-checkout">Checkout</button>
+        </div>
+    </div>
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
